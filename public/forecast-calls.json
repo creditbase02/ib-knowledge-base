@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_id": "ib-knowledge-base",
-  "content_as_of": "2026-11-20",
+  "content_as_of": "2026-11-25",
   "reference_year": 2026,
   "source_url": "https://creditbase02.github.io/ib-knowledge-base/forecast/",
   "calls": [
@@ -863,11 +863,11 @@
       "type": "Spread",
       "call": "95bps",
       "target_date": "2027-06-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -875,11 +875,11 @@
       "type": "Spread",
       "call": "90bps",
       "target_date": "2027-03-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -887,11 +887,11 @@
       "type": "Spread",
       "call": "85bps",
       "target_date": "2026-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -899,11 +899,11 @@
       "type": "Spread",
       "call": "105bps",
       "target_date": "2027-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -911,11 +911,11 @@
       "type": "Spread",
       "call": "100bps",
       "target_date": "2027-09-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -924,7 +924,7 @@
       "call": ">93bps",
       "target_date": "",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "本期明確重申。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-06/index.html"
@@ -934,12 +934,24 @@
       "asset": "US IG",
       "type": "Gross Supply",
       "call": "$2.4Tn",
-      "target_date": "2027-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "target_date": "2027",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
+    },
+    {
+      "broker": "GS",
+      "asset": "US IG",
+      "type": "Gross Supply",
+      "call": "$2.3Tn",
+      "target_date": "2026",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
+      "status": "Latest",
+      "note": "",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -948,8 +960,8 @@
       "call": "Pharmaceuticals",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -960,8 +972,8 @@
       "call": "Healthcare",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -972,8 +984,8 @@
       "call": "Energy",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -984,8 +996,8 @@
       "call": "Banking",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -996,8 +1008,8 @@
       "call": "Aerospace & Defense",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1008,7 +1020,7 @@
       "call": "Healthcare/Pharma",
       "target_date": "",
       "call_date": "2026-10-30",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "建議增加與AI Spread相關較低的Sector作防禦配置。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-30/index.html"
@@ -1020,7 +1032,7 @@
       "call": "Financials",
       "target_date": "",
       "call_date": "2026-10-30",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "建議增加與AI Spread相關較低的Sector作防禦配置。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-30/index.html"
@@ -1032,8 +1044,8 @@
       "call": "Utilities",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1044,8 +1056,8 @@
       "call": "Technology",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1056,8 +1068,8 @@
       "call": "Retailers",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1068,8 +1080,8 @@
       "call": "REITs",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1080,8 +1092,8 @@
       "call": "Media Entertainment",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1092,8 +1104,8 @@
       "call": "Home Construction",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1104,8 +1116,8 @@
       "call": "Food and Beverage",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1116,8 +1128,8 @@
       "call": "Diversified Manufacturing",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1128,8 +1140,8 @@
       "call": "Construction Machinery",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1140,8 +1152,8 @@
       "call": "Building Materials",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1152,8 +1164,8 @@
       "call": "Automotive",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -1164,8 +1176,8 @@
       "call": "$440Bn global direct",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "全球五家hyperscaler直接發債，跨幣別；不是僅USD IG供給。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2303,11 +2315,11 @@
       "type": "Spread",
       "call": "410bps",
       "target_date": "2027-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2315,11 +2327,11 @@
       "type": "Spread",
       "call": "390bps",
       "target_date": "2027-09-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2327,11 +2339,11 @@
       "type": "Spread",
       "call": "370bps",
       "target_date": "2027-06-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2339,11 +2351,11 @@
       "type": "Spread",
       "call": "345bps",
       "target_date": "2027-03-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2351,11 +2363,11 @@
       "type": "Spread",
       "call": "325bps",
       "target_date": "2026-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2364,7 +2376,7 @@
       "call": ">335bps",
       "target_date": "",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "本期明確重申。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-06/index.html"
@@ -2375,11 +2387,11 @@
       "type": "Gross Supply",
       "call": "$375Bn",
       "target_date": "2027",
-      "call_date": "2026-11-06",
-      "as_of_date": "2026-11-18",
-      "status": "Carried",
-      "note": "本期明確重申。",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-06/index.html"
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
+      "status": "Latest",
+      "note": "",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2387,11 +2399,11 @@
       "type": "Gross Supply",
       "call": "$340Bn",
       "target_date": "2026",
-      "call_date": "2026-11-06",
-      "as_of_date": "2026-11-18",
-      "status": "Carried",
-      "note": "本期明確重申。",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-06/index.html"
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
+      "status": "Latest",
+      "note": "",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2400,8 +2412,8 @@
       "call": "Wirelines",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2412,8 +2424,8 @@
       "call": "Wireless",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2424,8 +2436,8 @@
       "call": "Pharmaceuticals",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2436,8 +2448,8 @@
       "call": "Healthcare",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2448,8 +2460,8 @@
       "call": "Energy",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2460,8 +2472,8 @@
       "call": "Cable Satellite",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2472,8 +2484,8 @@
       "call": "Banking",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2484,8 +2496,8 @@
       "call": "Aerospace & Defense",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2496,8 +2508,8 @@
       "call": "Technology",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2508,8 +2520,8 @@
       "call": "Retailers",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2520,8 +2532,8 @@
       "call": "REITs",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2532,8 +2544,8 @@
       "call": "Media Entertainment",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2544,8 +2556,8 @@
       "call": "Home Construction",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2556,8 +2568,8 @@
       "call": "Food and Beverage",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2568,8 +2580,8 @@
       "call": "Diversified Manufacturing",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2580,8 +2592,8 @@
       "call": "Construction Machinery",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2592,8 +2604,8 @@
       "call": "Building Materials",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2604,8 +2616,8 @@
       "call": "Automotive",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -2891,11 +2903,11 @@
       "type": "Spread",
       "call": "95bps",
       "target_date": "2026-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2903,11 +2915,11 @@
       "type": "Spread",
       "call": "110bps",
       "target_date": "2027-03-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2915,11 +2927,11 @@
       "type": "Spread",
       "call": "108bps",
       "target_date": "2027-06-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2927,11 +2939,11 @@
       "type": "Spread",
       "call": "105bps",
       "target_date": "2027-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2939,11 +2951,11 @@
       "type": "Spread",
       "call": "105bps",
       "target_date": "2027-09-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2952,7 +2964,7 @@
       "call": "128bps",
       "target_date": "",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "本期明確重申。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-06/index.html"
@@ -2961,25 +2973,25 @@
       "broker": "GS",
       "asset": "EUR IG",
       "type": "Gross Supply",
-      "call": "€900Bn",
+      "call": "$900Bn",
       "target_date": "2027",
-      "call_date": "2026-10-30",
-      "as_of_date": "2026-11-18",
-      "status": "Carried",
-      "note": "本期表格／Key views重申。",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-30/index.html"
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
+      "status": "Latest",
+      "note": "歐元市場發行表以$列示。",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
       "asset": "EUR IG",
       "type": "Gross Supply",
-      "call": "€850Bn",
+      "call": "$850Bn",
       "target_date": "2026",
-      "call_date": "2026-10-30",
-      "as_of_date": "2026-11-18",
-      "status": "Carried",
-      "note": "本期表格／Key views重申。",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-30/index.html"
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
+      "status": "Latest",
+      "note": "歐元市場發行表以$列示。",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -2988,8 +3000,8 @@
       "call": "Pharmaceuticals",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3000,8 +3012,8 @@
       "call": "Healthcare",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3012,8 +3024,8 @@
       "call": "Energy",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3024,8 +3036,8 @@
       "call": "Banking",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3036,8 +3048,8 @@
       "call": "Aerospace & Defense",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3048,8 +3060,8 @@
       "call": "Utilities",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3060,8 +3072,8 @@
       "call": "Technology",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3072,8 +3084,8 @@
       "call": "Retailers",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3084,8 +3096,8 @@
       "call": "REITs",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3096,8 +3108,8 @@
       "call": "Media Entertainment",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3108,8 +3120,8 @@
       "call": "Food and Beverage",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3120,8 +3132,8 @@
       "call": "Diversified Manufacturing",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3132,8 +3144,8 @@
       "call": "Construction Machinery",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3144,8 +3156,8 @@
       "call": "Building Materials",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3156,8 +3168,8 @@
       "call": "Automotive",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3168,7 +3180,7 @@
       "call": "French Banks",
       "target_date": "",
       "call_date": "2026-10-30",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "對整體歐洲Banks較建設性，但French Banks維持underweight。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-30/index.html"
@@ -3180,7 +3192,7 @@
       "call": "French Financials",
       "target_date": "2027",
       "call_date": "2026-10-02",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "GS預期法國Financials在2027年總統選舉前相對落後。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-02/index.html"
@@ -3371,11 +3383,11 @@
       "type": "Spread",
       "call": "400bps",
       "target_date": "2027-03-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -3383,11 +3395,11 @@
       "type": "Spread",
       "call": "390bps",
       "target_date": "2027-06-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -3395,11 +3407,11 @@
       "type": "Spread",
       "call": "385bps",
       "target_date": "2027-09-30",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -3407,11 +3419,11 @@
       "type": "Spread",
       "call": "380bps",
       "target_date": "2027-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -3419,11 +3431,11 @@
       "type": "Spread",
       "call": "355bps",
       "target_date": "2026-12-31",
-      "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -3432,7 +3444,7 @@
       "call": "446bps",
       "target_date": "",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-11-18",
+      "as_of_date": "2026-11-25",
       "status": "Carried",
       "note": "本期明確重申。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-06/index.html"
@@ -3441,25 +3453,25 @@
       "broker": "GS",
       "asset": "EUR HY",
       "type": "Gross Supply",
-      "call": "€130Bn",
+      "call": "$130Bn",
       "target_date": "2027",
-      "call_date": "2026-10-30",
-      "as_of_date": "2026-11-18",
-      "status": "Carried",
-      "note": "本期表格／Key views重申。",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-30/index.html"
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
+      "status": "Latest",
+      "note": "歐元市場發行表以$列示。",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
       "asset": "EUR HY",
       "type": "Gross Supply",
-      "call": "€115Bn",
+      "call": "$115Bn",
       "target_date": "2026",
-      "call_date": "2026-10-30",
-      "as_of_date": "2026-11-18",
-      "status": "Carried",
-      "note": "本期表格／Key views重申。",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-10-30/index.html"
+      "call_date": "2026-11-25",
+      "as_of_date": "2026-11-25",
+      "status": "Latest",
+      "note": "歐元市場發行表以$列示。",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-25/index.html"
     },
     {
       "broker": "GS",
@@ -3468,8 +3480,8 @@
       "call": "Wirelines",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3480,8 +3492,8 @@
       "call": "Wireless",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3492,8 +3504,8 @@
       "call": "Pharmaceuticals",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3504,8 +3516,8 @@
       "call": "Healthcare",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3516,8 +3528,8 @@
       "call": "Energy",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3528,8 +3540,8 @@
       "call": "Cable Satellite",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3540,8 +3552,8 @@
       "call": "Banking",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3552,8 +3564,8 @@
       "call": "Technology",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3564,8 +3576,8 @@
       "call": "Retailers",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3576,8 +3588,8 @@
       "call": "REITs",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3588,8 +3600,8 @@
       "call": "Media Entertainment",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3600,8 +3612,8 @@
       "call": "Home Construction",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3612,8 +3624,8 @@
       "call": "Food and Beverage",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3624,8 +3636,8 @@
       "call": "Diversified Manufacturing",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3636,8 +3648,8 @@
       "call": "Construction Machinery",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3648,8 +3660,8 @@
       "call": "Building Materials",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
@@ -3660,8 +3672,8 @@
       "call": "Automotive",
       "target_date": "2027-12-31",
       "call_date": "2026-11-18",
-      "as_of_date": "2026-11-18",
-      "status": "Latest",
+      "as_of_date": "2026-11-25",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/gs-global-credit-trader-2026-11-18/index.html"
     },
