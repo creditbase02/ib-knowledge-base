@@ -101,14 +101,16 @@ class GeneratedSiteTests(unittest.TestCase):
             self.assertTrue(end is None or end >= as_of)
         sectors = [item["call"] for item in self.forecast["calls"] if item["broker"] == "BofA" and item["asset"] == "US IG" and item["type"] == "Overweight Sector"]
         self.assertTrue({"Utilities", "Banks/Brokers", "Technology ex-AI"}.issubset(sectors))
-        # Nov-13 explicitly moves Energy/Pipelines to MW and reiterates Telecom UW.
+        # Energy/Pipelines were moved to Market Weight and should not appear as OW.
         self.assertNotIn("Pipelines", sectors)
         self.assertNotIn("Energy", sectors)
+        # BofA US IG Telecom remains an underweight sector call in the current feed.
+        # Do not hard-code the source date: it advances when a later report reiterates the UW.
         telecom = [item for item in self.forecast["calls"] if item["broker"] == "BofA" and item["asset"] == "US IG" and item["call"] == "Telecom"]
         self.assertEqual(len(telecom), 1)
         self.assertEqual(telecom[0]["type"], "Underweight Sector")
-        self.assertEqual(telecom[0]["call_date"], "2026-11-13")
         self.assertEqual(telecom[0]["status"], "Latest")
+        self.assertLessEqual(telecom[0]["call_date"], self.forecast["content_as_of"])
         self.assertNotIn("$200Bn per year", [item["call"] for item in self.forecast["calls"]])
 
     def test_rv_is_external_and_legacy_path_redirects(self) -> None:
@@ -240,7 +242,18 @@ class GeneratedSiteTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertNotRegex(forecast.lower(), r"to\s*text")
-        self.assertIn("有 EUR HY coverage，無有效 house call。", forecast)
+        # EUR HY wording must follow the public feed, not a particular week's
+        # "no house call" sentence (a later report may add a spread target).
+        eur_hy_spreads = [
+            item for item in self.forecast["calls"]
+            if item["asset"] == "EUR HY" and item["type"] == "Spread" and item["status"] == "Latest"
+        ]
+        if eur_hy_spreads:
+            self.assertNotIn("有 EUR HY coverage，無有效 house call。", forecast)
+            for item in eur_hy_spreads:
+                self.assertIn(item["call"], forecast)
+        else:
+            self.assertIn("有 EUR HY coverage，無有效 house call。", forecast)
 
     def test_social_metadata_is_scoped(self) -> None:
         self.assertIn("https://creditbase02.github.io/ib-knowledge-base/og.png", self.home)
