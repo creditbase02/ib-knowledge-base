@@ -618,9 +618,12 @@ def page_shell(
 </html>"""
 
 
-def load_content(source_root: Path) -> tuple[list[dict], list[dict], str, dict[str, list[dict[str, str]]]]:
+def load_content(
+    source_root: Path, *, config: dict | None = None
+) -> tuple[list[dict], list[dict], str, dict[str, list[dict[str, str]]]]:
     ledger = json.loads((source_root / ".forecast-calls.json").read_text(encoding="utf-8"))
     coverage = {entry["source_report"]: entry["assets"] for entry in ledger.get("coverage", [])}
+    general_report_slugs = set((load_config() if config is None else config).get("GeneralCreditReports", []))
     reports: list[dict] = []
     seen_slugs: set[str] = set()
     for path in sorted(source_root.glob("*/*.md")):
@@ -632,14 +635,14 @@ def load_content(source_root: Path) -> tuple[list[dict], list[dict], str, dict[s
         required = {"broker", "report_title", "report_date"}
         if missing := required - frontmatter.keys():
             raise ValueError(f"{relative} 缺少欄位：{', '.join(sorted(missing))}")
-        if relative not in coverage:
+        slug = slugify(frontmatter["broker"], frontmatter["report_title"], frontmatter["report_date"])
+        if relative not in coverage and slug not in general_report_slugs:
             raise ValueError(f"{relative} 缺少 asset coverage")
         public_body = remove_source_section(body)
         summary = extract_section(public_body, "重點摘要")
         topics = extract_section(public_body, "主題整理")
         if not topics:
             raise ValueError(f"{relative} 缺少主題整理")
-        slug = slugify(frontmatter["broker"], frontmatter["report_title"], frontmatter["report_date"])
         if slug in seen_slugs:
             raise ValueError(f"報告網址重複：{slug}")
         seen_slugs.add(slug)
@@ -648,7 +651,7 @@ def load_content(source_root: Path) -> tuple[list[dict], list[dict], str, dict[s
                 "broker": frontmatter["broker"],
                 "title": frontmatter["report_title"],
                 "date": frontmatter["report_date"],
-                "assets": coverage[relative],
+                "assets": coverage.get(relative, []),
                 "summary": summary,
                 "summary_text": plain_text(summary),
                 "topics": topics,
@@ -972,7 +975,7 @@ def build(config: dict) -> tuple[Path, dict]:
         raise ValueError(f"Processed 來源不存在：{source_root}")
     if output.parent != SITE_DIR:
         raise ValueError("OutputDir 必須位於 site 目錄內")
-    reports, weekly, tracker, calls = load_content(source_root)
+    reports, weekly, tracker, calls = load_content(source_root, config=config)
     temporary = SITE_DIR / f".public-build-{uuid.uuid4().hex}"
     temporary.mkdir()
     try:

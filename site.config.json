@@ -4,5 +4,6 @@
   "SourceRoot": "../Processed",
   "OutputDir": "public",
   "IncludeForecast": true,
+  "GeneralCreditReports": ["barclays-us-credit-alpha-2026-12-04"],
   "Visibility": "public-sanitized"
 }
