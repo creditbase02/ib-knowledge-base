@@ -207,6 +207,19 @@ class GeneratedSiteTests(unittest.TestCase):
             self.assertEqual(set(report), allowed)
             self.assertTrue(report["summary"])
 
+    def test_general_report_is_searchable_without_forecast_coverage(self) -> None:
+        report = next(
+            item for item in self.search["reports"]
+            if item["broker"] == "Barclays"
+            and item["title"] == "US Credit Alpha"
+            and item["date"] == "2026-12-04"
+        )
+        self.assertEqual(report["assets"], [])
+        self.assertIn('barclays-us-credit-alpha-2026-12-04', report["url"])
+        self.assertFalse(any(
+            report["url"] in item["source_url"] for item in self.forecast["calls"]
+        ))
+
     def test_all_expected_pages_exist(self) -> None:
         report_pages = list((PUBLIC_DIR / "reports").glob("*/index.html"))
         weekly_pages = list((PUBLIC_DIR / "weekly").glob("*/index.html"))
