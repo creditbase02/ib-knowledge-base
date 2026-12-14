@@ -105,12 +105,15 @@ class GeneratedSiteTests(unittest.TestCase):
         self.assertNotIn("Pipelines", sectors)
         self.assertNotIn("Energy", sectors)
         # BofA US IG Telecom remains an underweight sector call in the current feed.
-        # Do not hard-code the source date: it advances when a later report reiterates the UW.
+        # A subsequent report may reaffirm the call or carry it forward.
         telecom = [item for item in self.forecast["calls"] if item["broker"] == "BofA" and item["asset"] == "US IG" and item["call"] == "Telecom"]
         self.assertEqual(len(telecom), 1)
-        self.assertEqual(telecom[0]["type"], "Underweight Sector")
-        self.assertEqual(telecom[0]["status"], "Latest")
-        self.assertLessEqual(telecom[0]["call_date"], self.forecast["content_as_of"])
+        telecom_call = telecom[0]
+        self.assertEqual(telecom_call["type"], "Underweight Sector")
+        self.assertLessEqual(telecom_call["call_date"], telecom_call["as_of_date"])
+        self.assertLessEqual(telecom_call["as_of_date"], self.forecast["content_as_of"])
+        expected_status = "Carried" if telecom_call["call_date"] < telecom_call["as_of_date"] else "Latest"
+        self.assertEqual(telecom_call["status"], expected_status)
         self.assertNotIn("$200Bn per year", [item["call"] for item in self.forecast["calls"]])
 
     def test_rv_is_external_and_legacy_path_redirects(self) -> None:
