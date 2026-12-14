@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-07T10:56:58+08:00",
+  "built_at": "2026-12-14T10:27:28+08:00",
   "visibility": "public-sanitized",
-  "report_count": 172,
-  "weekly_count": 20,
+  "report_count": 180,
+  "weekly_count": 21,
   "forecast_included": true,
-  "content_sha256": "6f59767f1caebf3a6bb64ef3a03ecaa83b8c930f565de576acda8258f0611b7a",
+  "content_sha256": "5cd4580fdfc62d2c1aa534c981e01dbd771217321ab2fa751d1de1c0bcef5d0f",
   "validation": {
     "status": "PASS"
   }
