@@ -3,10 +3,10 @@
   "site_id": "ib-knowledge-base",
   "production_url": "https://creditbase02.github.io/ib-knowledge-base/",
   "commit_sha": "PENDING_CI",
-  "built_at": "2026-12-14T10:27:28+08:00",
+  "built_at": "2026-12-14T13:03:38+08:00",
   "content_as_of": "2026-12-11",
   "validation_status": "PASS",
-  "content_sha256": "5cd4580fdfc62d2c1aa534c981e01dbd771217321ab2fa751d1de1c0bcef5d0f",
+  "content_sha256": "1a617777852937286111a139fbc1770f86343c9c7725605c042acba87a6d9507",
   "datasets": {
     "forecast": {
       "asset": "forecast-calls.json",
