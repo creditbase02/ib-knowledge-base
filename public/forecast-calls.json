@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_id": "ib-knowledge-base",
-  "content_as_of": "2026-12-11",
+  "content_as_of": "2026-12-18",
   "reference_year": 2026,
   "source_url": "https://creditbase02.github.io/ib-knowledge-base/forecast/",
   "calls": [
@@ -640,18 +640,6 @@
       "status": "Carried",
       "note": "BofA 2026 US IG Spread house target。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-ig-credit-strategist-2026-09-11/index.html"
-    },
-    {
-      "broker": "BofA",
-      "asset": "US IG",
-      "type": "Gross Supply",
-      "call": "$0Bn–$5Bn",
-      "target_date": "2026-12-14/2026-12-18",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "status": "Latest",
-      "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-ig-credit-strategist-2026-12-11/index.html"
     },
     {
       "broker": "BofA",
@@ -1380,7 +1368,7 @@
       "call": "90bps JULI",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-24/index.html"
@@ -1392,7 +1380,7 @@
       "call": "tighten",
       "target_date": "2026-12",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "偏向收回至少部分近期widening；約10bps僅為歷史季節性套用，不作點位目標。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-06/index.html"
@@ -1404,8 +1392,8 @@
       "call": "$2.1Tn",
       "target_date": "2027-12-31",
       "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "status": "Latest",
+      "as_of_date": "2026-12-18",
+      "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
     },
@@ -1416,7 +1404,7 @@
       "call": "$36Bn",
       "target_date": "2026-12",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "季節性供需段明確給出目標。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-06/index.html"
@@ -1427,11 +1415,11 @@
       "type": "Overweight Sector",
       "call": "Yankee Banks",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1439,11 +1427,11 @@
       "type": "Overweight Sector",
       "call": "UK Holdco",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1451,11 +1439,11 @@
       "type": "Overweight Sector",
       "call": "Tobacco",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1463,11 +1451,11 @@
       "type": "Overweight Sector",
       "call": "Medical Devices",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1475,11 +1463,11 @@
       "type": "Overweight Sector",
       "call": "Large Cap Pharma",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1487,11 +1475,11 @@
       "type": "Overweight Sector",
       "call": "Japanese Banks",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1499,11 +1487,11 @@
       "type": "Overweight Sector",
       "call": "Finance Companies",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1511,11 +1499,11 @@
       "type": "Overweight Sector",
       "call": "Euro Senior",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1523,11 +1511,11 @@
       "type": "Overweight Sector",
       "call": "Euro Sen Non Pref",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1535,11 +1523,11 @@
       "type": "Overweight Sector",
       "call": "Australia/NZ Banks",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1547,11 +1535,11 @@
       "type": "Overweight Sector",
       "call": "Aerospace/Defense",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1560,7 +1548,7 @@
       "call": "Hyperscalers 相對其他Technology",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-24/index.html"
@@ -1572,7 +1560,7 @@
       "call": "BDC",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "仍overweight，可能在年底前轉neutral。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-24/index.html"
@@ -1584,7 +1572,7 @@
       "call": "Front-end Financials",
       "target_date": "",
       "call_date": "2026-10-16",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "JPM認為front-end Financials是近期防禦性配置。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-10-16/index.html"
@@ -1595,11 +1583,23 @@
       "type": "Underweight Sector",
       "call": "Telecoms",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
+    },
+    {
+      "broker": "JPM",
+      "asset": "US IG",
+      "type": "Underweight Sector",
+      "call": "Technology",
+      "target_date": "",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
+      "status": "Latest",
+      "note": "",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1607,11 +1607,11 @@
       "type": "Underweight Sector",
       "call": "Retail",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1619,11 +1619,11 @@
       "type": "Underweight Sector",
       "call": "Refiners",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1631,11 +1631,11 @@
       "type": "Underweight Sector",
       "call": "P&C Insurance",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1643,11 +1643,11 @@
       "type": "Underweight Sector",
       "call": "Paper/Packaging",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1655,11 +1655,11 @@
       "type": "Underweight Sector",
       "call": "Non-Food Retail",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1667,11 +1667,11 @@
       "type": "Underweight Sector",
       "call": "Media Entertainment",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1679,11 +1679,11 @@
       "type": "Underweight Sector",
       "call": "Food/Drug Retail",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1691,11 +1691,11 @@
       "type": "Underweight Sector",
       "call": "Food/Beverages",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1703,11 +1703,11 @@
       "type": "Underweight Sector",
       "call": "Energy Services",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1715,11 +1715,11 @@
       "type": "Underweight Sector",
       "call": "Domestic Telecoms",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1727,11 +1727,11 @@
       "type": "Underweight Sector",
       "call": "Diversified Media",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1739,11 +1739,11 @@
       "type": "Underweight Sector",
       "call": "Consumer Products",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1751,11 +1751,11 @@
       "type": "Underweight Sector",
       "call": "Chemicals",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1763,11 +1763,11 @@
       "type": "Underweight Sector",
       "call": "Canadian Banks",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1775,11 +1775,11 @@
       "type": "Underweight Sector",
       "call": "Cable/Satellite",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1787,11 +1787,11 @@
       "type": "Underweight Sector",
       "call": "Basic Industries",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1799,11 +1799,11 @@
       "type": "Underweight Sector",
       "call": "Automotive Suppliers",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1811,11 +1811,11 @@
       "type": "Underweight Sector",
       "call": "Automotive Manufacturing",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1823,11 +1823,11 @@
       "type": "Underweight Sector",
       "call": "Automotive Finance Companies",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1835,11 +1835,11 @@
       "type": "Underweight Sector",
       "call": "Automotive",
       "target_date": "",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -1848,7 +1848,7 @@
       "call": "Technology ex-Hyperscalers 相對Hyperscalers",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-24/index.html"
@@ -1860,7 +1860,7 @@
       "call": "Building Materials",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-24/index.html"
@@ -1872,7 +1872,7 @@
       "call": "$225Bn",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "母公司發行；另有GPU與資料中心融資$225Bn。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-11-24/index.html"
@@ -1884,7 +1884,7 @@
       "call": "$230Bn",
       "target_date": "2026",
       "call_date": "2026-09-18",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "JPM對2026年hyperscaler gross issuance的年度預估；年初至今為$182Bn。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-09-18/index.html"
@@ -1896,7 +1896,7 @@
       "call": "$50Bn",
       "target_date": "2026年末前",
       "call_date": "2026-08-07",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "JPM TMT團隊估計超大規模雲端業者今年餘下發行量。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-credit-market-outlook-and-strategy-2026-08-07/index.html"
@@ -2436,7 +2436,7 @@
       "call": "325bps",
       "target_date": "2027-12",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2448,7 +2448,7 @@
       "call": "300–400bps",
       "target_date": "2027-01-01/2027-12-31",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2460,7 +2460,7 @@
       "call": "475bps",
       "target_date": "2027-12",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2472,7 +2472,7 @@
       "call": "275bps",
       "target_date": "2027-12",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2484,7 +2484,7 @@
       "call": "325–350bps",
       "target_date": "2027-01-01/2027-12-31",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2496,7 +2496,7 @@
       "call": "$340Bn",
       "target_date": "2027-12-31",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2508,7 +2508,7 @@
       "call": "$330Bn",
       "target_date": "2026-12-31",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2520,7 +2520,7 @@
       "call": "$22.083Bn",
       "target_date": "2026-12",
       "call_date": "2026-11-12",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "當期供需表。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-12/index.html"
@@ -2532,7 +2532,7 @@
       "call": "Technology",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2544,7 +2544,7 @@
       "call": "Gaming",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2556,7 +2556,7 @@
       "call": "Utilities",
       "target_date": "",
       "call_date": "2026-09-25",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "BofA將Utilities列為HY OW。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-09-25/index.html"
@@ -2568,7 +2568,7 @@
       "call": "Travel/Leisure",
       "target_date": "",
       "call_date": "2026-08-06",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "HY sector recommendation",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-08-06/index.html"
@@ -2580,7 +2580,7 @@
       "call": "Transportation",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2592,7 +2592,7 @@
       "call": "Real Estate",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2604,7 +2604,7 @@
       "call": "Packaging/Paper",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2616,7 +2616,7 @@
       "call": "Media",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "UW+",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2628,7 +2628,7 @@
       "call": "Healthcare",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2640,7 +2640,7 @@
       "call": "Food Producers",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2652,7 +2652,7 @@
       "call": "Chemicals",
       "target_date": "",
       "call_date": "2026-11-23",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-11-23/index.html"
@@ -2664,7 +2664,7 @@
       "call": "約$30Bn",
       "target_date": "2H 2026",
       "call_date": "2026-07-30",
-      "as_of_date": "2026-12-10",
+      "as_of_date": "2026-12-17",
       "status": "Carried",
       "note": "AI-adjacent supply pipeline",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-high-yield-and-loan-strategy-2026-07-30/index.html"
@@ -2988,7 +2988,7 @@
       "call": "365bps",
       "target_date": "2027-12-31",
       "call_date": "2026-12-04",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-12-04/index.html"
@@ -3000,7 +3000,7 @@
       "call": "475bps",
       "target_date": "2026-12",
       "call_date": "2026-09-18",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "Leveraged Loan年底Spread target，由525bps下調。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-09-18/index.html"
@@ -3012,7 +3012,7 @@
       "call": "315bps",
       "target_date": "2026-12",
       "call_date": "2026-09-18",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "US HY bond年底Spread target，由350bps下調。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-09-18/index.html"
@@ -3024,7 +3024,7 @@
       "call": "$375Bn",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3036,7 +3036,7 @@
       "call": "Telecommunications",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3048,7 +3048,7 @@
       "call": "Paper & Packaging",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3060,7 +3060,7 @@
       "call": "Consumer Products",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3072,7 +3072,7 @@
       "call": "Metals & Mining",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3084,7 +3084,7 @@
       "call": "Industrials",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3096,7 +3096,7 @@
       "call": "Housing",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3108,7 +3108,7 @@
       "call": "Gaming/Leisure",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3120,7 +3120,7 @@
       "call": "Financials",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3132,7 +3132,7 @@
       "call": "Energy",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3144,7 +3144,7 @@
       "call": "Chemicals",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3156,7 +3156,7 @@
       "call": "Automotive",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-high-yield-and-leveraged-loan-2026-11-24/index.html"
@@ -3348,8 +3348,8 @@
       "call": "tighten約20bps",
       "target_date": "2027-12-31",
       "call_date": "2026-12-04",
-      "as_of_date": "2026-12-04",
-      "status": "Latest",
+      "as_of_date": "2026-12-18",
+      "status": "Carried",
       "note": "2027年變動幅度",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-12-04/index.html"
     },
@@ -3360,7 +3360,7 @@
       "call": "80–85bps",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -3372,7 +3372,7 @@
       "call": "tighten",
       "target_date": "2026-12",
       "call_date": "2026-11-13",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "明確看年底進一步rally。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-13/index.html"
@@ -3384,7 +3384,7 @@
       "call": "€750–775Bn",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -3396,7 +3396,7 @@
       "call": "€700Bn",
       "target_date": "2026-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -3408,7 +3408,7 @@
       "call": "Capital Goods",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -3420,7 +3420,7 @@
       "call": "Hyperscalers 戰術性",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -3432,7 +3432,7 @@
       "call": "Industrials",
       "target_date": "2027",
       "call_date": "2026-11-13",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "2027偏好長期EBITDA margin波動較低Sector。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-13/index.html"
@@ -3444,7 +3444,7 @@
       "call": "Healthcare",
       "target_date": "2027",
       "call_date": "2026-11-13",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "2027偏好長期EBITDA margin波動較低Sector。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-13/index.html"
@@ -3456,7 +3456,7 @@
       "call": "Consumer Goods",
       "target_date": "2027",
       "call_date": "2026-11-13",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "2027偏好長期EBITDA margin波動較低Sector。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-13/index.html"
@@ -3468,7 +3468,7 @@
       "call": "Real Estate",
       "target_date": "2026-12",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "選後背景支持利率敏感Sector年底rally。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-06/index.html"
@@ -3480,7 +3480,7 @@
       "call": "Banks",
       "target_date": "2026-12",
       "call_date": "2026-11-06",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "選後背景支持利率敏感Sector年底rally。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-06/index.html"
@@ -3492,7 +3492,7 @@
       "call": "Exporters vs Domestics",
       "target_date": "2026-12",
       "call_date": "2026-10-30",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "年底前偏好出口企業、尤其周邊國家，對沖消費信心下降。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-10-30/index.html"
@@ -3504,7 +3504,7 @@
       "call": "Energy",
       "target_date": "",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "減少Energy longs，對沖和平情境。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -3516,7 +3516,7 @@
       "call": "占比增加 若地緣風險與油價下降",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -3528,7 +3528,7 @@
       "call": "增加",
       "target_date": "",
       "call_date": "2026-10-16",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "BofA預期未來幾季歐元計價hyperscaler供給增加；原文未給數值與可精確換算的日期。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-10-16/index.html"
@@ -3839,11 +3839,11 @@
       "type": "Spread",
       "call": "110bps",
       "target_date": "2026-12",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -3851,11 +3851,11 @@
       "type": "Spread",
       "call": "100bps",
       "target_date": "2027-12",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -3863,11 +3863,11 @@
       "type": "Gross Supply",
       "call": "€730Bn",
       "target_date": "2026-12-31",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -3875,11 +3875,11 @@
       "type": "Gross Supply",
       "call": "€700Bn",
       "target_date": "2027-12-31",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -3888,7 +3888,7 @@
       "call": "Retail",
       "target_date": "",
       "call_date": "2026-11-27",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-11-27/index.html"
@@ -3900,7 +3900,7 @@
       "call": "Oil & Gas",
       "target_date": "",
       "call_date": "2026-11-27",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-11-27/index.html"
@@ -3912,7 +3912,7 @@
       "call": "Autos",
       "target_date": "",
       "call_date": "2026-11-27",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-11-27/index.html"
@@ -3924,7 +3924,7 @@
       "call": "€50Bn",
       "target_date": "2027",
       "call_date": "2026-11-13",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "2027暫估供給。",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-11-13/index.html"
@@ -3936,7 +3936,7 @@
       "call": "€27Bn",
       "target_date": "2026 Sep-Nov",
       "call_date": "2026-08-14",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "JPM expects almost €27Bn of hyperscaler paper to print in euros during the September-November primary window.",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-08-14/index.html"
@@ -4176,8 +4176,8 @@
       "call": "tighten約50bps",
       "target_date": "2027-12-31",
       "call_date": "2026-12-04",
-      "as_of_date": "2026-12-04",
-      "status": "Latest",
+      "as_of_date": "2026-12-18",
+      "status": "Carried",
       "note": "2027年變動幅度",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-12-04/index.html"
     },
@@ -4188,7 +4188,7 @@
       "call": "290bps",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -4200,7 +4200,7 @@
       "call": "€125Bn",
       "target_date": "2027-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -4212,7 +4212,7 @@
       "call": "€110Bn",
       "target_date": "2026-12-31",
       "call_date": "2026-11-24",
-      "as_of_date": "2026-12-04",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/bofa-the-european-credit-strategist-2026-11-24/index.html"
@@ -4523,11 +4523,11 @@
       "type": "Spread",
       "call": "375bps",
       "target_date": "2026-12",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -4535,11 +4535,11 @@
       "type": "Spread",
       "call": "350bps",
       "target_date": "2027-12",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
       "note": "",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -4547,11 +4547,11 @@
       "type": "Gross Supply",
       "call": "€140Bn",
       "target_date": "2026-12-31",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
-      "note": "排除銀行與保險",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "note": "排除銀行及保險",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -4559,11 +4559,11 @@
       "type": "Gross Supply",
       "call": "€110Bn",
       "target_date": "2027-12-31",
-      "call_date": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "call_date": "2026-12-18",
+      "as_of_date": "2026-12-18",
       "status": "Latest",
-      "note": "排除銀行與保險",
-      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-11/index.html"
+      "note": "排除銀行及保險",
+      "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-12-18/index.html"
     },
     {
       "broker": "JPM",
@@ -4572,7 +4572,7 @@
       "call": "Chemicals",
       "target_date": "",
       "call_date": "2026-11-27",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-11-27/index.html"
@@ -4584,7 +4584,7 @@
       "call": "Autos",
       "target_date": "",
       "call_date": "2026-11-27",
-      "as_of_date": "2026-12-11",
+      "as_of_date": "2026-12-18",
       "status": "Carried",
       "note": "",
       "source_url": "https://creditbase02.github.io/ib-knowledge-base/reports/jpm-european-credit-weekly-2026-11-27/index.html"
